@@ -1,0 +1,7 @@
+__pycache__/
+
+Datasets/
+Split/
+Models/
+
+trained_classifier.keras
